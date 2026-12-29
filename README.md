@@ -4,9 +4,9 @@
 
 ZYNEX 是一款运行在 Windows 上的多智能体工作台。把同一个项目交给多个 AI，划清各自能改动的范围，再从一个窗口看进度、审核交付、处理异常。每个工位都在专用的 Linux 环境里工作。
 
-**[下载 Windows 安装器 · 约 140 KiB](https://github.com/nzk126/zynex/releases/download/v1.4.0-preview.3.3/ZYNEX-Setup.exe)**　·　[发行说明与校验值](https://github.com/nzk126/zynex/releases/tag/v1.4.0-preview.3.3)　·　[首次使用](#首次使用)　·　[反馈问题](https://github.com/nzk126/zynex/issues)
+**[下载 Windows 安装器 · 约 140 KiB](https://github.com/nzk126/zynex/releases/download/v1.4.0-preview.3.4/ZYNEX-Setup.exe)**　·　[发行说明与校验值](https://github.com/nzk126/zynex/releases/tag/v1.4.0-preview.3.4)　·　[首次使用](#首次使用)　·　[反馈问题](https://github.com/nzk126/zynex/issues)
 
-> **1.4 Preview 3.3**　Windows x64 已完成安装包与隔离环境验收。ARM64 已打包，等待真机验证。预览版请保留独立的项目备份。
+> **1.4 Preview 3.4**　Windows x64 已验证原地更新。ARM64 安装组件已校验，本次修订尚待真机验证。预览版请保留独立的项目备份。
 
 ## 一次协作是怎样的
 
@@ -24,12 +24,18 @@ ZYNEX 是一款运行在 Windows 上的多智能体工作台。把同一个项�
 
 请准备一台支持 WSL 2 的 Windows 10 或 11 电脑、一只用于保存钥匙的 U 盘，以及可访问 GitHub 的网络。首次启用系统组件可能需要管理员确认。若看到「请重启电脑」，请保存工作，重启 Windows 后再打开 ZYNEX。
 
-1. 下载并核对 **ZYNEX-Setup.exe**。安装器尚未进行代码签名，SHA-256 见[发行说明](https://github.com/nzk126/zynex/releases/tag/v1.4.0-preview.3.3)。GitHub 自动生成的源码压缩包无法用于安装。
+1. 下载并核对 **ZYNEX-Setup.exe**。安装器尚未进行代码签名，SHA-256 见[发行说明](https://github.com/nzk126/zynex/releases/tag/v1.4.0-preview.3.4)。GitHub 自动生成的源码压缩包无法用于安装。
 2. 选择空目录。安装器会识别系统架构，下载并校验缺少的组件。首次完整安装在 x64 上约需下载 130.8 MiB。
 3. 按向导选择钥匙盘、设置加密空间和管理密码，再配置审核方式。
 4. 导入时，把应用生成的一次性命令交给你信任的项目 AI。核对项目内容、工位分工与索引方案，确认各工位可以修改的范围。
 
 还没导入第一个项目时，右上角的「打开设置」也能用。新手教学从添加项目开始，随后介绍工位分工、邀请 AI 和审核。窗口、托盘和桌面快捷方式随日夜模式换色。
+
+## 钥匙盘已经插上，怎样打开档案？
+
+「AI 目标」「邀请 AI」和「档案库」会分别显示钥匙盘、数据盘和管理状态。收起窗口或管理验证到期后，工位仍可继续工作。
+
+看到「工位已就绪，管理已锁定」时，直接在当前页点「解锁管理」，按提示验证本机密码，再点「解锁加密空间」。完成后会回到原页。无需重新导入或开启全量 Max。若提示设备未接入，请按页面标明的盘检查连接，再点「重新检测」。
 
 ## 怎么审核
 
